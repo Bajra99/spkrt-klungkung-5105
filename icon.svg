@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="24" fill="#0B4A7D"/>
+  <rect x="10" y="10" width="108" height="108" rx="18" fill="none" stroke="#F59E0B" stroke-width="3" opacity="0.85"/>
+  <text x="64" y="58" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="1">SPKRT</text>
+  <rect x="28" y="72" width="72" height="26" rx="6" fill="#F59E0B"/>
+  <text x="64" y="90" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="800" fill="#0B1320">5105</text>
+</svg>
